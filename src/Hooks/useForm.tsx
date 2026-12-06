@@ -13,6 +13,10 @@ const types = {
     regex: /^[a-zA-Z0-9]{3,}$/,
     message: "O nome de usuário precisa ter pelo menos 3 caracteres",
   },
+  number: {
+    regex: /^\d+$/,
+    message: 'Utiliza Números apenas'
+  }
 };
 
 type ValidatorType = keyof typeof types | false;
