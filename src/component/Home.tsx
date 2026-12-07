@@ -1,7 +1,12 @@
 import React from "react";
+import Feed from "./Feed/Feed";
 
 const Home: React.FC = () => {
-  return <div className="pt-20">Home</div>;
+  return (
+    <section>
+      <Feed />
+    </section>
+  )
 };
 
 export default Home;
